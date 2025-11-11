@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Bus Tracker</string>
+    <string name="registration">Registration</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="email">Email</string>
+    <string name="register">Register</string>
+    <string name="select_role">Select Your Role</string>
+    <string name="passenger">I\'m a Passenger</string>
+    <string name="driver">I\'m a Bus Driver</string>
+    <string name="find_bus">Find Your Bus</string>
+    <string name="from_location">From Location</string>
+    <string name="to_location">To Location</string>
+    <string name="search_buses">Search Buses</string>
+    <string name="buy_ticket">Buy Ticket</string>
+    <string name="payment">Payment</string>
+    <string name="ticket_details">Ticket Details</string>
+    <string name="payment_method">Payment Method</string>
+    <string name="proceed_payment">Proceed to Payment</string>
+    <string name="driver_dashboard">Driver Dashboard</string>
+    <string name="bus_information">Bus Information</string>
+    <string name="bus_number">Bus Number</string>
+    <string name="route">Route</string>
+    <string name="start_tracking">Start Tracking</string>
+    <string name="stop_tracking">Stop Tracking</string>
+</resources>
